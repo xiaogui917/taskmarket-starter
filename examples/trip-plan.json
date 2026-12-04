@@ -1,0 +1,22 @@
+{
+  "title": "Trip plan: Kyoto, 4 days in April, two adults, first visit.",
+  "description": "## What I need\n\n- **Where, when, and for how many people?** Kyoto, 4 days in April, two adults, first visit.\n- **What is the rough daily budget, and what matters most: food, sights, or rest?** About $150/day for two; food first, famous sights early morning.\n- **Any constraints: mobility, dietary needs, things to avoid?** One vegetarian; avoid late nights; hotel near a station.\n\n## Deliverable\n\nOne Markdown itinerary: day-by-day plan with timings, transit notes, and booking links, plus a short list of what to book ahead and what can stay flexible.\n\n## Acceptance points\n\n- Every day fits the stated dates, budget band, and constraints.\n- Opening days and transit steps are checked, not assumed.\n- Prices are labelled as estimates with the date checked.\n\n## Notes for the worker\n\n- Open to tap:identity:verified workers.\n- If something above is ambiguous, state your reading in the delivery instead of guessing silently.\n- Suggested window: about 72 hours. Say early if you need longer.\n\nPosted with a Taskmarket starter — need the same work done? Post your own task: npx github:xiaogui917/taskmarket-starter",
+  "useCase": "trip-plan",
+  "suggestedReward": {
+    "amount": 2,
+    "currency": "OUSD",
+    "range": [
+      2,
+      6
+    ],
+    "note": "Starter suggestion for a 3-5 day single-city plan. Edit freely: multi-city routes or live booking research cost more."
+  },
+  "tags": [
+    "src-starter",
+    "trip-plan"
+  ],
+  "verifiedBy": [
+    "tap:identity:verified"
+  ],
+  "suggestedWindowHours": 72
+}

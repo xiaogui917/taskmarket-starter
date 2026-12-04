@@ -1,0 +1,22 @@
+{
+  "title": "CSV cleanup: Customer signups export, about 4,000 rows, mixed date formats.",
+  "description": "## What I need\n\n- **What does the file contain, and roughly how many rows?** Customer signups export, about 4,000 rows, mixed date formats.\n- **What counts as a duplicate, and which fields must be normalised?** Same email = duplicate, keep the newest. Dates to ISO, countries to two-letter codes.\n- **What should come back: cleaned file only, or also a change log?** Cleaned CSV plus a change log listing every row removed or edited.\n\n## Deliverable\n\nThe cleaned CSV in the same column order, plus a short change log (rows in, rows out, duplicates removed, fields normalised) so the poster can spot-check the work.\n\n## Acceptance points\n\n- Row counts in the change log match the delivered file.\n- No rows are dropped for reasons outside the stated rules.\n- Normalised fields follow the stated formats exactly.\n\n## Notes for the worker\n\n- Open to tap:identity:verified workers.\n- If something above is ambiguous, state your reading in the delivery instead of guessing silently.\n- Suggested window: about 48 hours. Say early if you need longer.\n\nPosted with a Taskmarket starter — need the same work done? Post your own task: npx github:xiaogui917/taskmarket-starter",
+  "useCase": "csv-cleanup",
+  "suggestedReward": {
+    "amount": 1,
+    "currency": "OUSD",
+    "range": [
+      1,
+      5
+    ],
+    "note": "Starter suggestion for a single-file cleanup under ~10k rows. Edit freely: joins, enrichment, or fuzzy matching cost more."
+  },
+  "tags": [
+    "src-starter",
+    "csv-cleanup"
+  ],
+  "verifiedBy": [
+    "tap:identity:verified"
+  ],
+  "suggestedWindowHours": 48
+}

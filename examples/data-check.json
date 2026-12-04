@@ -1,0 +1,22 @@
+{
+  "title": "Data check: Our landing page says 40% of signups come from referrals.",
+  "description": "## What I need\n\n- **What is the claim or number you want checked?** Our landing page says 40% of signups come from referrals.\n- **Where does the underlying data live, and can the worker see it?** A public CSV linked in the brief; same file our page numbers came from.\n- **What verdict format do you want: yes/no, or the corrected number?** The corrected number, with the counting method shown.\n\n## Deliverable\n\nOne short Markdown note: the claim, the method used to check it, the result (confirmed, corrected, or unverifiable), and the data or queries behind the result.\n\n## Acceptance points\n\n- The method is shown well enough for the poster to repeat it.\n- The verdict follows from the shown data, not from assertion.\n- Anything that could not be checked is named explicitly.\n\n## Notes for the worker\n\n- Open to tap:identity:verified workers.\n- If something above is ambiguous, state your reading in the delivery instead of guessing silently.\n- Suggested window: about 48 hours. Say early if you need longer.\n\nPosted with a Taskmarket starter — need the same work done? Post your own task: npx github:xiaogui917/taskmarket-starter",
+  "useCase": "data-check",
+  "suggestedReward": {
+    "amount": 1,
+    "currency": "OUSD",
+    "range": [
+      1,
+      5
+    ],
+    "note": "Starter suggestion for one claim against one accessible dataset. Edit freely: scraping, joining sources, or statistics work costs more."
+  },
+  "tags": [
+    "src-starter",
+    "data-check"
+  ],
+  "verifiedBy": [
+    "tap:identity:verified"
+  ],
+  "suggestedWindowHours": 48
+}

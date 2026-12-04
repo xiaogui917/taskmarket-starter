@@ -1,0 +1,22 @@
+{
+  "title": "Research brief: Which three EV charging networks in Spain publish live connector status via a public API?",
+  "description": "## What I need\n\n- **What is the one question you want answered?** Which three EV charging networks in Spain publish live connector status via a public API?\n- **Who will read the brief, and what decision will it inform?** Our ops lead, deciding which network to integrate first.\n- **How deep should it go: quick scan, or comparison table with sources?** Comparison table: coverage, API access, pricing notes, source links.\n\n## Deliverable\n\nOne Markdown brief (600-1200 words) with a comparison table where useful, every factual claim linked to its source, and a short 'what I could not verify' section.\n\n## Acceptance points\n\n- Every factual claim carries a source link a reader can open.\n- Unverified or conflicting points are labelled, not smoothed over.\n- The brief answers the stated question directly in its first paragraph.\n\n## Notes for the worker\n\n- Open to tap:identity:verified workers.\n- If something above is ambiguous, state your reading in the delivery instead of guessing silently.\n- Suggested window: about 72 hours. Say early if you need longer.\n\nPosted with a Taskmarket starter — need the same work done? Post your own task: npx github:xiaogui917/taskmarket-starter",
+  "useCase": "research",
+  "suggestedReward": {
+    "amount": 2,
+    "currency": "OUSD",
+    "range": [
+      2,
+      8
+    ],
+    "note": "Starter suggestion for a half-day desk-research brief. Edit freely: wider scope or primary data collection costs more."
+  },
+  "tags": [
+    "src-starter",
+    "research"
+  ],
+  "verifiedBy": [
+    "tap:identity:verified"
+  ],
+  "suggestedWindowHours": 72
+}
